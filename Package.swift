@@ -18,18 +18,18 @@ let package = Package(
         ),
     ],
     dependencies: [
-        .package(url: "https://github.com/bytedance/AdsGlobalPackage", exact: "8.2.1-release.2"),
+        .package(url: "https://github.com/bytedance/AdsGlobalPackage", exact: "8.4.0-release.7"),
     ],
     targets: [
         .binaryTarget(
             name: "AnickSDKFramework",
-            url: "https://github.com/mobcomms/AnickSDK-Specs/releases/download/2.0.15-happypoint/AnickSDKFramework.xcframework.zip",
-            checksum: "987b6751b25fc177939e8a28c5c73a2935909e6836b271784afca876a95bac8c"
+            url: "https://github.com/mobcomms/AnickSDK-Specs/releases/download/2.0.16-happypoint/AnickSDKFramework.xcframework.zip",
+            checksum: "ca5b1172a81b5b83fa5c5b2b72051731827dba9b0b192d6ab3ad8cd90db75a44"
         ),
         .binaryTarget(
             name: "AnickSDKFrameworkBinary_Happypoint",
-            url: "https://github.com/mobcomms/AnickSDK-Specs/releases/download/2.0.15-happypoint/AnickSDKFramework_happypoint.xcframework.zip",
-            checksum: "bc821e06c5ea14607a2646649d5281a77dabbdf0d0bf7f60358747384078d6ca"
+            url: "https://github.com/mobcomms/AnickSDK-Specs/releases/download/2.0.16-happypoint/AnickSDKFramework_happypoint.xcframework.zip",
+            checksum: "20bb6197d5a24cf96f2db23138dec547795d216a70c89019fd952b643e70fce6"
         ),
         .target(
             name: "AnickSDKFramework_Happypoint",
