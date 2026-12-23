@@ -1,0 +1,25 @@
+<!-- 전면 로딩화면 폴백 — CDN 5종 미캐시 · 로딩 HTML 로드 실패 시에만 뜬다. CDN 교체 대상이 아니라 SDK 영구 동봉. 외부 참조 0건 유지. (AOS 와 같은 파일) -->
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <title>Loading</title>
+    <style>
+      html,body { margin:0; height:100%; overflow:hidden; background:#ffffff; }
+      body { display:flex; align-items:center; justify-content:center; }
+      .spinner {
+        width:36px; height:36px; border-radius:50%;
+        border:3px solid #e5e5e5; border-top-color:#9e9e9e;
+        animation:rotate .9s linear infinite;
+      }
+      @keyframes rotate { to { transform:rotate(360deg); } }
+    </style>
+  </head>
+  <body>
+    <div class="spinner"></div>
+  </body>
+</html>
